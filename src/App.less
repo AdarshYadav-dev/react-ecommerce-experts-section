@@ -1,0 +1,135 @@
+@font-family: Cambria;
+@primary-color: #942994;
+@text-white: #ffffff;
+@text-black: #000000;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: @font-family;
+}
+
+.center {
+  max-width: 2129px;
+  margin: 0 auto;
+  width: 90%;
+}
+
+.content {
+  background-color: @primary-color;
+  margin-top: 100px;
+  border-radius: 20px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+
+  .container-logo {
+    img {
+      height: 532px;
+      width: 860px;
+      border-top-left-radius: 20px;
+      border-bottom-left-radius: 20px;
+      // object-fit: cover;
+    }
+  }
+
+  .container-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    gap: 20px;
+    flex: 1;
+
+    .content-title {
+      font-weight: 700;
+      font-size: 48px;
+      line-height: 60px;
+      color: @text-white;
+    }
+
+    .content-para {
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 32px;
+      color: @text-white;
+      max-width: 517px;
+    }
+
+    .content-btn {
+      color: @text-black;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 20px;
+      width: 200px;
+      height: 54px;
+      border-radius: 5px;
+      margin-top: 20px;
+      border: none;
+      cursor: pointer;
+      background-color: @text-white;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background-color: lighten(@text-white, 10%);
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .content {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+
+    .container-logo {
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    .container-content {
+      position: static;
+      padding: 30px;
+      align-items: center;
+
+      .content-title {
+        font-size: 36px;
+        line-height: 48px;
+      }
+
+      .content-para {
+        font-size: 18px;
+        line-height: 28px;
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .content {
+    margin-top: 50px;
+
+    .container-content {
+      padding: 20px;
+
+      .content-title {
+        font-size: 28px;
+      }
+
+      .content-para {
+        font-size: 16px;
+        line-height: 24px;
+      }
+
+      .content-btn {
+        width: 100%;
+      }
+    }
+  }
+}
