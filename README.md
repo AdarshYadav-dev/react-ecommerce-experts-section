@@ -1,4 +1,4 @@
-# 🛍️ Ecommerce Experts Section
+#  Ecommerce Experts Section
 
 A modern **React** project styled using **LESS CSS**, demonstrating responsive design, position properties, and clean layout practices.  
 This section highlights an _Ecommerce Experts_ hero area with text, button, and image alignment.
@@ -16,7 +16,7 @@ This section highlights an _Ecommerce Experts_ hero area with text, button, and 
 
 ---
 
-## ⚙️ Setup & Run Locally
+## Setup & Run Locally
 
 1. Clone the repository
    ```bash
